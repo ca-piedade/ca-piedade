@@ -25,12 +25,3 @@
 Prototype for reliable F&B reporting that combines AI-based analysis with blockchain-based data provenance.  
 Developed as part of the MTDN project at ISCTE.  
 [Repository](https://github.com/ca-piedade/fair-mtdn-prototype) *(private)*
-
-<br>
-
-<div align="center">
-  <p>
-    <a href="mailto:carla.piedade@icloud.com">Email</a> · 
-    Open to research collaborations and PhD opportunities
-  </p>
-</div>
